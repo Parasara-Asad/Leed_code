@@ -10,6 +10,6 @@ class Solution {
                 nums[j] = nums[i];
             }
         }
-        return j+1;
+        return 1+j;
     }
 }
